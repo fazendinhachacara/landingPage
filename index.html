@@ -47,8 +47,7 @@ a{color:#3F4348}a:hover{color:#1F2124}
 /* Grupos: cartões que abrem um painel com líderes e carrossel de fotos */
 /* O dense faz os cartões seguintes ocuparem a linha do cartão aberto, e o painel cai logo abaixo dela. */
 .grupos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;grid-auto-flow:dense}
-@media (min-width: 700px) and (max-width: 1199px){.grupos-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width: 1200px){.grupos-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}.grupo-card .info{padding:12px 16px 18px}.grupo-card img,.grupo-card .logo-ebd{margin-left:16px !important}}
+@media (min-width: 700px){.grupos-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .grupo-card{appearance:none;margin:0;padding:0;text-align:left;font:inherit;color:inherit;border:1px solid #E2D9CB;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:#FFFFFF;cursor:pointer;transition:box-shadow .2s,border-color .2s}
 .grupo-card:hover{border-color:#B9AD99}
 .grupo-card:focus-visible{outline:3px solid #2F68B0;outline-offset:3px}
@@ -258,10 +257,14 @@ a{color:#3F4348}a:hover{color:#1F2124}
 <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <span style="font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #5A5E63">Nossos pastores</span>
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', Georgia, serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.15">Pr. Emerson Silva e Eliene Silva</h2>
-<!-- BIO E MENSAGEM DOS PASTORES: descomente quando o texto estiver pronto
+<!-- BIO DOS PASTORES: descomente quando o texto estiver pronto
 <p style="margin: 0; color: #3A3D42">[Bio curta do casal: há quanto tempo pastoreiam a igreja, família e um pouco do chamado deles.]</p>
-<blockquote style="margin: 8px 0 0; padding: 20px 24px; background: #FFFFFF; border: 1px solid #E2D9CB; border-radius: 16px; font-family: 'Bricolage Grotesque', Georgia, serif; font-size: 22px; line-height: 1.4">“[Uma mensagem dos pastores para quem está chegando]”</blockquote>
 -->
+<figure style="margin: 8px 0 0; padding: 20px 24px; background: #FFFFFF; border: 1px solid #E2D9CB; border-radius: 16px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #5A5E63">Palavra pastoral</span>
+<blockquote style="margin: 0; font-family: 'Bricolage Grotesque', Georgia, serif; font-size: 22px; line-height: 1.4">“E eu levantarei pastores sobre elas, os quais as apascentarão e elas não mais temerão, nem estarão consternadas, e nenhum deles faltará, diz o SENHOR.”</blockquote>
+<figcaption style="font-size: 15px; font-weight: 600; color: #5A5E63">Jeremias 23:4 · BKJ</figcaption>
+</figure>
 </div>
 </section>
 
@@ -411,21 +414,29 @@ a{color:#3F4348}a:hover{color:#1F2124}
       logo: 'img/vozes-de-siao.png', logoEstilo: 'object-fit: cover; background: #FFFFFF',
       horarios: [['Culto', 'toda segunda-feira, 19h30'], ['Ensaio', '1º e 3º domingo do mês, 17h']],
       lideres: { foto: 'img/grupos/vozes-lideres.jpg', posicao: 'center 35%', nomes: 'Valdirene, Elineia e Conceição' },
-      fotos: [{ src: 'img/grupos/vozes-1.jpg', alt: 'Integrantes reunidos no templo, de preto com lenço vermelho' }]
+      fotos: [
+        { src: 'img/grupos/vozes-1.jpg', alt: 'Irmãs de preto com lenço florido, junto com os obreiros, diante do letreiro Jesus no altar' },
+        { src: 'img/grupos/vozes-2.jpg', alt: 'Irmãs de preto com lenço florido cantando durante o culto' }
+      ]
     },
     {
       id: 'valentes', nome: 'Valentes de Davi', sub: 'Varões', cor: '#1C1D1F',
       logo: 'img/valentes-de-davi.png', logoEstilo: 'object-fit: contain; padding: 6px; box-sizing: border-box; background: #FFFFFF',
       horarios: [['Culto', 'todo 4º domingo do mês, 18h30'], ['Ensaio', 'sábados, 19h (sob aviso prévio)']],
-      lideres: { foto: '', nomes: '' },
-      fotos: []
+      lideres: { foto: '', nomes: 'Ev. Rogério e Ob. Eliseu' },
+      fotos: [{ src: 'img/grupos/valentes-1.jpg', alt: 'Varões de terno cantando no altar durante o Culto dos Varões' }]
     },
     {
       id: 'selo', nome: 'Selo da Promessa', sub: 'Jovens', cor: '#2F68B0',
       logo: 'img/selo-da-promessa.png', logoEstilo: 'object-fit: cover; background: #000000',
       horarios: [['Culto', 'todo 3º domingo do mês, 18h30'], ['Ensaio', 'domingos, 11h']],
-      lideres: { foto: '', nomes: '' },
-      fotos: [{ src: 'img/grupos/selo-1.jpg', alt: 'Jovens no altar segurando caixas com os seus nomes' }]
+      lideres: { foto: 'img/grupos/selo-lideres.jpg', posicao: 'center 38%', nomes: 'Coop. Edison e Irmã Alessandra' },
+      fotos: [
+        { src: 'img/grupos/selo-1.jpg', alt: 'Jovens no altar segurando caixas com os seus nomes' },
+        { src: 'img/grupos/selo-2.jpg', alt: 'Jovens e líderes reunidos em volta do bolo em uma festa de aniversário' },
+        { src: 'img/grupos/selo-3.jpg', alt: 'Moças do grupo reunidas no templo, diante da decoração com discos de vinil' },
+        { src: 'img/grupos/selo-4.jpg', alt: 'Rapazes do grupo sentados juntos em um auditório' }
+      ]
     },
     {
       id: 'cordeirinhos', nome: 'Cordeirinhos de Jesus', sub: 'Crianças', cor: 'linear-gradient(120deg, #F5C842, #EE86B0)',
@@ -440,10 +451,25 @@ a{color:#3F4348}a:hover{color:#1F2124}
       ]
     },
     {
+      id: 'semeado', nome: 'SEMEADO', sub: 'Missões', cor: '#0C273C',
+      logo: 'img/semeado.jpg', logoEstilo: 'object-fit: cover; background: #0C273C',
+      horarios: [],
+      lideres: { foto: '', nomes: 'Diac. Cloves e Ob. Jairo' },
+      fotos: [
+        { src: 'img/grupos/semeado-1.jpg', alt: 'Integrantes de preto com lenço vermelho reunidos no templo decorado com bandeiras de vários países' },
+        { src: 'img/grupos/semeado-2.jpg', alt: 'Culto de Missões, com integrantes segurando bandeiras diante do altar' },
+        { src: 'img/grupos/semeado-3.jpg', alt: 'Evangelismo à noite na rua, com placa Jesus é a solução para todos os problemas' },
+        { src: 'img/grupos/semeado-4.jpg', alt: 'Equipe de colete de Missões entregando folhetos na calçada' },
+        { src: 'img/grupos/semeado-5.jpg', alt: 'Irmão de colete pregando com microfone na rua durante o evangelismo' },
+        { src: 'img/grupos/semeado-6.jpg', alt: 'Equipe de Missões reunida em frente à igreja antes de sair para evangelizar' },
+        { src: 'img/grupos/semeado-7.jpg', alt: 'Equipe de colete de Missões caminhando pelas ruas do bairro' }
+      ]
+    },
+    {
       id: 'ebd', nome: 'Escola Bíblica Dominical', sub: 'EBD · Todas as idades', cor: '#2E6B57',
       logo: '', logoEstilo: '',
       horarios: [['Aula', 'todo domingo, 9h']],
-      lideres: { foto: '', nomes: '' },
+      lideres: { foto: '', nomes: 'Ev. Rogério e Ob. Jairo' },
       fotos: [
         { src: 'img/grupos/ebd-1.jpg', alt: 'Professor ensinando a classe de adultos' },
         { src: 'img/grupos/ebd-2.jpg', alt: 'Classe em oração ao final da aula' },
